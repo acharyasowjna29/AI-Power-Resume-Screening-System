@@ -181,9 +181,9 @@ if st.button("Analyze Resumes"):
             missing_skills = [s for s in required_skills if s not in resume_lower]
 
             # STATUS
-            if ats_score >= 40:
+            if ats_score >= 80:
                 status = "✅ SHORTLISTED"
-            elif ats_score >= 30:
+            elif ats_score >= 60:
                 status = "⚠️ CONSIDER"
             else:
                 status = "❌ REJECTED"
